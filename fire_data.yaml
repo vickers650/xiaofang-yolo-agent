@@ -1,0 +1,5 @@
+path: /mnt/workspace/agent4_yolo_pipeline_my/datasets/fire_data
+train: images
+val: images
+names:
+  0: fire_hydrant

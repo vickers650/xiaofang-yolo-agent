@@ -1,0 +1,37 @@
+cat > .gitignore << 'EOF'
+# 密钥与环境
+.env
+.*.env
+env
+env/
+venv/
+.venv/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+._*
+
+# 模型权重
+*.pt
+custom_models/*.pt
+
+# 数据集与训练产物
+datasets/
+runs/
+output/
+logs/
+archive/
+frames/
+
+# 输入视频
+input/*
+!input/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+EOF
